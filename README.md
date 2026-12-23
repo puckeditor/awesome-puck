@@ -20,6 +20,7 @@
 ## Components
 
 * [rich-text](https://www.npmjs.com/package/@tohuhono/puck-rich-text): A rich text component with an inline editor.
+* [puck-plugin-plandalf](https://github.com/plandalf/puck-plugin-plandalf): A Buy button, inline checkout and deadline timer from Plandalf.
 
 ## CMS/DXP Stacks
 
